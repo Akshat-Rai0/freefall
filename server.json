@@ -3,7 +3,7 @@
   "name": "io.github.walidboulanouar/freefall",
   "title": "Freefall",
   "description": "Voice-and-screen computer-use agent with MCP tools for macOS, Windows and Linux",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "websiteUrl": "https://github.com/walidboulanouar/freefall#use-it-from-other-agents-mcp",
   "repository": {
     "url": "https://github.com/walidboulanouar/freefall",
